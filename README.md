@@ -1,10 +1,3 @@
-1. Billing Data Migration Pipeline
-
-Suggested repo name: billing-data-migration-pipeline
-Description (GitHub "About"): Containerised FastAPI + MySQL pipeline for billing data ingestion, validation, reconciliation and rollback, with idempotent processing and CI (93 passing tests).
-Topics: python fastapi mysql sqlalchemy docker docker-compose github-actions ci-cd pytest data-pipeline rest-api devops
-
-markdown
 # Billing Data Migration Pipeline
 
 ![CI](https://github.com/swapnilpawar0204/billing-data-migration-pipeline/actions/workflows/ci.yml/badge.svg)
