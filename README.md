@@ -7,7 +7,7 @@ Topics: python fastapi mysql sqlalchemy docker docker-compose github-actions ci-
 markdown
 # Billing Data Migration Pipeline
 
-![CI](https://github.com/swapnilpawar0204/billing-data-migration-pipeline/actions/workflows/TODO-workflow-file.yml/badge.svg)
+![CI](https://github.com/swapnilpawar0204/billing-data-migration-pipeline/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.x-blue)
 ![Tests](https://img.shields.io/badge/tests-93%20passing-brightgreen)
 
